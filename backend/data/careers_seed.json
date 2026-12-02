@@ -1,0 +1,138 @@
+[
+  {
+    "title": "AI Engineer",
+    "domain": "Artificial Intelligence",
+    "description": "Designs, builds, and deploys intelligent systems, neural network models, and AI solutions for complex real-world automation.",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "TensorFlow", "NumPy", "Pandas"],
+    "optional_skills": ["Natural Language Processing", "Computer Vision", "Docker", "FastAPI", "Git"],
+    "roadmap": [
+      {"level": 1, "topic": "Python Programming & Mathematics for AI", "skills": ["Python", "NumPy", "Pandas"]},
+      {"level": 2, "topic": "Core Machine Learning Fundamentals", "skills": ["Machine Learning", "Scikit-Learn"]},
+      {"level": 3, "topic": "Deep Learning & Neural Networks", "skills": ["Deep Learning", "PyTorch", "TensorFlow"]},
+      {"level": 4, "topic": "AI Model Deployment & REST APIs", "skills": ["FastAPI", "Docker", "Git"]}
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "domain": "Artificial Intelligence",
+    "description": "Researches, builds, and optimizes machine learning algorithms and pipelines for scalable data processing and prediction.",
+    "required_skills": ["Python", "Machine Learning", "Scikit-Learn", "NumPy", "Pandas", "SQL", "Git"],
+    "optional_skills": ["Deep Learning", "PyTorch", "Docker", "AWS", "FastAPI"],
+    "roadmap": [
+      {"level": 1, "topic": "Data Manipulation & SQL Queries", "skills": ["Python", "SQL", "Pandas", "NumPy"]},
+      {"level": 2, "topic": "Supervised & Unsupervised Learning", "skills": ["Machine Learning", "Scikit-Learn"]},
+      {"level": 3, "topic": "MLOps & Model Lifecycle Management", "skills": ["Git", "Docker", "FastAPI"]},
+      {"level": 4, "topic": "Cloud Deployment & Production Scaling", "skills": ["AWS"]}
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "domain": "Data & Analytics",
+    "description": "Extracts actionable insights from structured and unstructured data using statistical modeling, ML, and data visualization.",
+    "required_skills": ["Python", "SQL", "NumPy", "Pandas", "Machine Learning", "Scikit-Learn"],
+    "optional_skills": ["Deep Learning", "Natural Language Processing", "Git", "Tableau"],
+    "roadmap": [
+      {"level": 1, "topic": "Exploratory Data Analysis & SQL", "skills": ["Python", "SQL", "Pandas", "NumPy"]},
+      {"level": 2, "topic": "Statistical Modeling & ML", "skills": ["Machine Learning", "Scikit-Learn"]},
+      {"level": 3, "topic": "Advanced NLP & Predictive Analytics", "skills": ["Natural Language Processing", "Git"]}
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "domain": "Software Engineering",
+    "description": "Develops robust server-side logic, RESTful APIs, database architectures, and high-performance microservices.",
+    "required_skills": ["Python", "FastAPI", "MongoDB", "SQL", "Git", "Docker"],
+    "optional_skills": ["PostgreSQL", "Redis", "Linux", "AWS", "JavaScript"],
+    "roadmap": [
+      {"level": 1, "topic": "Programming Fundamentals & Version Control", "skills": ["Python", "Git"]},
+      {"level": 2, "topic": "Database Management & SQL/NoSQL", "skills": ["SQL", "MongoDB", "PostgreSQL"]},
+      {"level": 3, "topic": "REST API Development with FastAPI", "skills": ["FastAPI", "Redis"]},
+      {"level": 4, "topic": "Containerization & Deployment", "skills": ["Docker", "Linux", "AWS"]}
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "domain": "Software Engineering",
+    "description": "Builds complete web applications covering frontend user interfaces, backend APIs, and database persistence layers.",
+    "required_skills": ["JavaScript", "React", "HTML/CSS", "Python", "FastAPI", "MongoDB", "Git"],
+    "optional_skills": ["Node.js", "TypeScript", "Docker", "SQL", "PostgreSQL"],
+    "roadmap": [
+      {"level": 1, "topic": "Frontend Web Development", "skills": ["HTML/CSS", "JavaScript", "React"]},
+      {"level": 2, "topic": "Backend REST APIs", "skills": ["Python", "FastAPI", "Node.js"]},
+      {"level": 3, "topic": "Databases & State Management", "skills": ["MongoDB", "SQL", "Git"]},
+      {"level": 4, "topic": "DevOps & Containerization", "skills": ["Docker", "TypeScript"]}
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "domain": "Data & Analytics",
+    "description": "Interprets data metrics, cleans complex datasets, and constructs interactive dashboards for business decisions.",
+    "required_skills": ["SQL", "Python", "Pandas", "NumPy"],
+    "optional_skills": ["Machine Learning", "Communication", "Problem Solving"],
+    "roadmap": [
+      {"level": 1, "topic": "SQL & Data Extraction", "skills": ["SQL"]},
+      {"level": 2, "topic": "Python Data Analysis", "skills": ["Python", "Pandas", "NumPy"]},
+      {"level": 3, "topic": "Business Reporting & Problem Solving", "skills": ["Problem Solving", "Communication"]}
+    ]
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "domain": "Artificial Intelligence",
+    "description": "Engineers visual perception algorithms, object detection networks, and image processing tools for computer vision systems.",
+    "required_skills": ["Python", "OpenCV", "PyTorch", "Deep Learning", "Computer Vision", "NumPy", "C++"],
+    "optional_skills": ["TensorFlow", "Docker", "Git", "Linux"],
+    "roadmap": [
+      {"level": 1, "topic": "Image Processing Basics", "skills": ["Python", "NumPy", "OpenCV"]},
+      {"level": 2, "topic": "Deep Learning & Vision Models", "skills": ["Deep Learning", "PyTorch", "Computer Vision"]},
+      {"level": 3, "topic": "High Performance C++ Implementation", "skills": ["C++", "Docker", "Git"]}
+    ]
+  },
+  {
+    "title": "NLP Engineer",
+    "domain": "Artificial Intelligence",
+    "description": "Develops natural language processing algorithms, sentiment analysis models, translation layers, and LLM pipelines.",
+    "required_skills": ["Python", "Natural Language Processing", "PyTorch", "Deep Learning", "Scikit-Learn", "FastAPI"],
+    "optional_skills": ["TensorFlow", "Docker", "Git", "MongoDB"],
+    "roadmap": [
+      {"level": 1, "topic": "Text Processing & Tokenization", "skills": ["Python", "Scikit-Learn"]},
+      {"level": 2, "topic": "NLP Deep Learning Models", "skills": ["Natural Language Processing", "Deep Learning", "PyTorch"]},
+      {"level": 3, "topic": "Serving NLP Microservices", "skills": ["FastAPI", "Docker", "Git"]}
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "domain": "Cloud & Infrastructure",
+    "description": "Architects, provisions, and maintains enterprise cloud infrastructures, automated pipelines, and cloud services.",
+    "required_skills": ["AWS", "Linux", "Docker", "Kubernetes", "Git"],
+    "optional_skills": ["Azure", "Google Cloud", "Python", "SQL"],
+    "roadmap": [
+      {"level": 1, "topic": "Linux Systems Administration & Shell Scripting", "skills": ["Linux", "Git"]},
+      {"level": 2, "topic": "Cloud Infrastructure on AWS", "skills": ["AWS", "Azure"]},
+      {"level": 3, "topic": "Container Orchestration with Kubernetes", "skills": ["Docker", "Kubernetes"]}
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "domain": "Cloud & Infrastructure",
+    "description": "Automates software delivery, continuous integration and deployment (CI/CD) pipelines, and container environments.",
+    "required_skills": ["Docker", "Kubernetes", "Linux", "Git", "AWS", "Python"],
+    "optional_skills": ["FastAPI", "PostgreSQL", "Redis"],
+    "roadmap": [
+      {"level": 1, "topic": "Version Control & Scripting", "skills": ["Git", "Linux", "Python"]},
+      {"level": 2, "topic": "CI/CD & Containerization", "skills": ["Docker", "AWS"]},
+      {"level": 3, "topic": "Kubernetes Cluster Management", "skills": ["Kubernetes"]}
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "domain": "Security",
+    "description": "Monitors network vulnerabilities, performs threat analysis, and enforces information security protocols.",
+    "required_skills": ["Linux", "Python", "SQL", "Problem Solving"],
+    "optional_skills": ["Git", "Communication", "Leadership"],
+    "roadmap": [
+      {"level": 1, "topic": "Network & Linux Fundamentals", "skills": ["Linux"]},
+      {"level": 2, "topic": "Security Scripting & Log Analysis", "skills": ["Python", "SQL"]},
+      {"level": 3, "topic": "Incident Response & Threat Mitigation", "skills": ["Problem Solving", "Communication"]}
+    ]
+  }
+]
